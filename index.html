@@ -166,7 +166,18 @@ label{font:600 15px Montserrat,sans-serif;display:block;margin-bottom:8px}
 .bank{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding:24px;border:1px solid var(--line);border-radius:6px}
 .bank dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;font-size:16px}
 .bank dt{color:var(--soft)}.bank dd{margin:0;font-weight:500}
-@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dep{margin-top:26px;padding:28px 24px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.dh{font-size:30px}
+.warn2{margin:0 0 20px;padding:12px 16px;border-left:3px solid var(--or);background:rgba(94,14,51,.55);font-size:16px}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.way{background:var(--bg2);border-radius:6px;padding:20px 20px 18px;border-top:3px solid var(--or)}
+.way h4,.errs h4{font:700 16px/1.35 Montserrat,sans-serif;margin:0 0 10px;color:var(--ink)}
+.way ol{margin:0;padding-left:20px;display:grid;gap:6px;font-size:15.5px}
+.way dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:15.5px}
+.way dt{color:var(--soft)}.way dd{margin:0;font-weight:500}
+.way .hint{font-size:14px;margin-top:12px}
+.errs{margin-top:20px}.errs ul{margin:0;padding-left:20px;display:grid;gap:6px;font-size:15.5px}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ways{grid-template-columns:1fr}}
 @media(max-width:600px){.steps,.bank{grid-template-columns:1fr}}
 </style>
 <section id="passos" style="background:var(--bg2)">
@@ -175,27 +186,55 @@ label{font:600 15px Montserrat,sans-serif;display:block;margin-bottom:8px}
     <p class="lead">Quatro etapas simples, que levam poucos minutos e podem ser feitas pelo aplicativo do seu banco.</p>
     <ol class="steps">
       <li><h3>Calcule</h3><p>Você pode destinar até 6% do seu Imposto de Renda devido. Para estimar esse valor, utilize a calculadora acima.</p></li>
-      <li><h3>Faça sua doação</h3><p>Realize um depósito identificado com seu CPF na conta exclusiva de captação do projeto:<br><strong>Banco do Brasil<br>Agência: 3610-2<br>Conta: 86.990-2</strong><br>Doe até 29 de dezembro de 2026.</p></li>
+      <li><h3>Faça sua doação</h3><p>Faça um <strong>depósito identificado</strong> na conta exclusiva de captação do projeto, no Banco do Brasil (agência 3610-2, conta 86990-2), informando o seu CPF e o código do tipo de aporte. Veja abaixo como preencher em cada banco. Doe até 29 de dezembro de 2026.</p></li>
       <li><h3>Receba seu recibo</h3><p>Envie o comprovante de depósito ao Concentus Musicus, <a href="mailto:concentusmusicusbh@gmail.com">concentusmusicusbh@gmail.com</a>, acompanhado de seu nome completo, CPF, endereço e e-mail. Você receberá o Recibo de Mecenato, documento comprobatório da sua doação incentivada.</p></li>
       <li><h3>Declare sua doação em 2027</h3><p>Na sua declaração de Imposto de Renda, acesse a ficha “Doações Efetuadas” e informe:<br><strong>Código 41 – Incentivo à Cultura<br>CNPJ: 27.933.405/0001-39<br>Valor: conforme o Recibo de Mecenato.</strong></p></li>
     </ol>
-    <div class="bank" style="background:var(--bg)">
-      <div>
-        <h3>Conta do projeto</h3>
-        <dl>
-          <dt>Banco</dt><dd>Banco do Brasil (001)</dd>
-          <dt>Agência</dt><dd>3610-2</dd>
-          <dt>Conta</dt><dd>86.990-2 (conta captação)</dd>
-          <dt>Favorecido</dt><dd>Concentus Musicum de Belo Horizonte Ltda</dd>
-          <dt>CNPJ</dt><dd>27.933.405/0001-39</dd>
-          <dt>Identificação</dt><dd>o seu CPF</dd>
-        </dl>
+    <div id="deposito" class="dep">
+      <h3 class="dh">Como fazer o depósito identificado</h3>
+      <p class="warn2">A conta captação só aceita <strong>depósito identificado</strong> ou <strong>TED com o código de finalidade da Lei Rouanet</strong>. Pix e transferências comuns são recusados pelo banco.</p>
+      <div class="ways">
+        <div class="way">
+          <h4>Pelo aplicativo ou internet banking do Banco do Brasil</h4>
+          <ol>
+            <li>Entre em <strong>Transferências → Depósito identificado</strong>.</li>
+            <li>Agência <strong>3610-2</strong>, conta <strong>86990-2</strong>.</li>
+            <li><strong>Identificador 1:</strong> o seu CPF, só os números, sem pontos nem traço.</li>
+            <li><strong>Identificador 2:</strong> digite apenas o número <strong>1</strong> (código de patrocínio).</li>
+            <li><strong>Identificador 3:</strong> deixe em branco.</li>
+            <li>Informe o valor e confirme.</li>
+          </ol>
+        </div>
+        <div class="way">
+          <h4>No caixa de uma agência do Banco do Brasil</h4>
+          <ol>
+            <li>Peça um <strong>depósito identificado</strong> na agência <strong>3610-2</strong>, conta <strong>86990-2</strong>.</li>
+            <li><strong>Identificador 1:</strong> o seu CPF, só os números.</li>
+            <li><strong>Identificador 2:</strong> o número <strong>1</strong>.</li>
+          </ol>
+          <p class="hint">Vale também para quem não tem conta no Banco do Brasil.</p>
+        </div>
+        <div class="way">
+          <h4>De outro banco, por TED</h4>
+          <dl>
+            <dt>Banco</dt><dd>Banco do Brasil (001)</dd>
+            <dt>Agência</dt><dd>3610-2</dd>
+            <dt>Conta corrente</dt><dd>86990-2</dd>
+            <dt>Favorecido</dt><dd>Concentus Musicum de Belo Horizonte Ltda</dd>
+            <dt>CNPJ</dt><dd>27.933.405/0001-39</dd>
+            <dt>Finalidade</dt><dd><strong>43 – Lei Rouanet – Patrocínio</strong></dd>
+          </dl>
+          <p class="hint">Se o aplicativo do seu banco não mostrar o campo "finalidade", a TED será recusada. Nesse caso, use o internet banking pelo computador, o caixa do seu banco ou uma agência do Banco do Brasil.</p>
+        </div>
       </div>
-      <div>
-        <h3>Envio do comprovante</h3>
-        <p style="margin:0 0 8px">E-mail: <a href="mailto:concentusmusicusbh@gmail.com">concentusmusicusbh@gmail.com</a></p>
-        <p style="margin:0 0 14px">Telefone e WhatsApp: <a href="https://wa.me/5531995861844">(31) 99586-1844</a>, com Flávio</p>
-        <p class="hint" style="margin:0">Esta é uma conta exclusiva do projeto, aberta e acompanhada pelo Ministério da Cultura. O nome do favorecido aparece com a razão social da empresa, ainda com a grafia antiga "Musicum". O prazo legal termina em 31 de dezembro; pedimos o depósito até o dia 29 para que o banco processe a operação a tempo.</p>
+      <div class="errs">
+        <h4>Deu erro?</h4>
+        <ul>
+          <li><strong>"Identificador 2 inválido":</strong> o campo leva só o número 1, nunca CPF ou CNPJ.</li>
+          <li><strong>"Conta não recebe crédito" ou "ordem rejeitada":</strong> você tentou uma transferência comum ou um Pix. Refaça como depósito identificado ou como TED com finalidade 43.</li>
+          <li>Ainda com dúvida? Fale com Flávio pelo WhatsApp <a href="https://wa.me/5531995861844">(31) 99586-1844</a> ou escreva para <a href="mailto:concentusmusicusbh@gmail.com">concentusmusicusbh@gmail.com</a>.</li>
+        </ul>
+        <p class="hint">O favorecido aparece com a razão social da empresa, ainda na grafia antiga "Musicum". O prazo legal termina em 31 de dezembro; pedimos o depósito até o dia 29 para que o banco processe a operação a tempo.</p>
       </div>
     </div>
   </div>
@@ -243,6 +282,7 @@ label{font:600 15px Montserrat,sans-serif;display:block;margin-bottom:8px}
     <details><summary>Vou gastar mais do que gastaria sem patrocinar?</summary><p>Não, desde que o valor fique dentro do limite de 6% do seu imposto devido. Você adianta o valor agora e ele volta integralmente na declaração de 2027, na forma de imposto a pagar menor ou de restituição maior.</p></details>
     <details><summary>E se eu patrocinar mais do que o meu limite?</summary><p>O patrocínio continua valendo e ajuda o projeto, mas a parte que passar dos 6% não é abatida do imposto.</p></details>
             <details><summary>Existe um valor mínimo para patrocinar?</summary><p>Não. Qualquer valor é bem-vindo e pode ser abatido no Imposto de Renda, dentro do limite de 6% do seu imposto devido. Patrocínios de até R$&nbsp;699 já garantem os benefícios da faixa Introitus.</p></details>
+    <details><summary>Posso fazer Pix ou uma transferência comum?</summary><p>Não. A conta captação do projeto só aceita depósito identificado no Banco do Brasil ou TED com a finalidade 43 – Lei Rouanet – Patrocínio. Pix e transferências comuns são recusados pelo banco. O passo a passo completo está na seção <a href="#deposito">Como fazer o depósito identificado</a>.</p></details>
     <details><summary>Quando recebo o recibo?</summary><p>Assim que o depósito for identificado na conta do projeto e o comprovante chegar com os seus dados, o Concentus emite o recibo de mecenato. Guarde-o junto com os documentos da declaração.</p></details>
       </div>
 </section>
