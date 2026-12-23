@@ -88,6 +88,7 @@ p,li,dd{text-wrap:pretty}h1,h2,h3{text-wrap:balance}
 .who p{margin:0;padding:16px 18px 16px 52px;position:relative;background:rgba(255,255,255,.03);border-radius:6px}
 .who p::before{content:"";position:absolute;left:18px;top:19px;width:20px;height:20px;border-radius:50%;background:var(--or) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='%231a0710' stroke-width='2.4' fill='none'/%3E%3C/svg%3E")}
 .who p.no::before{background:#7a3a52 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 6l8 8M14 6l-8 8' stroke='%23eadfd8' stroke-width='2.2'/%3E%3C/svg%3E")}
+.note2{margin:18px 0 0;max-width:80ch;color:var(--soft)}.note2 strong{color:var(--ink)}
 .simp{margin-top:22px;padding:24px 26px;border-radius:6px;border:1.5px solid var(--or);background:rgba(255,142,10,.06)}
 .simp h3{font-size:28px;margin-bottom:8px}.simp p{margin:0;max-width:80ch}
 @media(max-width:820px){.flow{grid-template-columns:1fr}.flow div{border-right:0;border-bottom:1px solid var(--line)}.who{grid-template-columns:1fr}}
@@ -101,6 +102,7 @@ p,li,dd{text-wrap:pretty}h1,h2,h3{text-wrap:balance}
       <div><b>100%</b>do valor doado ao projeto pode ser deduzido do seu Imposto de Renda, conforme o artigo 18 da Lei Rouanet.</div>
       <div><b>2027</b>Na declaração de 2027, sua doação realizada em 2026 se traduz em menos imposto a pagar ou maior restituição.</div>
     </div>
+    <p class="note2">O limite de 6% vale tanto para quem tem imposto a pagar quanto para quem recebe restituição. O cálculo é feito sobre o <strong>imposto devido</strong>, que existe mesmo quando o imposto já foi retido na fonte ao longo do ano. Quem recebe restituição passa a receber um valor maior.</p>
     <div class="simp">
       <h3>Você faz a declaração simplificada do Imposto de Renda ou é isento?</h3>
       <p>Também pode apoiar nosso projeto com qualquer valor! Basta realizar um depósito na mesma conta do projeto, seguindo o mesmo <a href="#deposito">procedimento</a>, porém sem o benefício da dedução fiscal.</p>
@@ -131,7 +133,7 @@ label{font:600 15px Montserrat,sans-serif;display:block;margin-bottom:8px}
 <section id="simule">
   <div class="wrap">
     <h2>Simule o seu patrocínio</h2>
-    <p class="lead">Use o valor do campo <strong>Imposto devido</strong>, que aparece no resumo da sua última declaração. Ele serve como estimativa para 2026; seu contador pode confirmar o número exato.</p>
+    <p class="lead">Use o valor do campo <strong>Imposto devido</strong>, que aparece no resumo da sua última declaração, tanto para quem teve imposto a pagar quanto para quem recebeu restituição. Ele serve como estimativa para 2026; seu contador pode confirmar o número exato.</p>
     <div class="calc">
       <div class="in">
         <div>
@@ -280,6 +282,7 @@ label{font:600 15px Montserrat,sans-serif;display:block;margin-bottom:8px}
   <div class="wrap">
     <h2>Dúvidas frequentes</h2>
     <details><summary>Vou gastar mais do que gastaria sem patrocinar?</summary><p>Não, desde que o valor fique dentro do limite de 6% do seu imposto devido. Você adianta o valor agora e ele volta integralmente na declaração de 2027, na forma de imposto a pagar menor ou de restituição maior.</p></details>
+    <details><summary>Recebo restituição do Imposto de Renda. Também posso abater?</summary><p>Sim. O limite de 6% é calculado sobre o imposto devido, e não sobre o imposto a pagar. Quem recebe restituição também tem imposto devido: ele apenas já foi retido na fonte ao longo do ano. Nesse caso, o valor patrocinado aumenta a sua restituição na declaração de 2027.</p></details>
     <details><summary>E se eu patrocinar mais do que o meu limite?</summary><p>O patrocínio continua valendo e ajuda o projeto, mas a parte que passar dos 6% não é abatida do imposto.</p></details>
             <details><summary>Faço a declaração simplificada ou sou isento. Posso apoiar?</summary><p>Sim, com qualquer valor. O procedimento é o mesmo descrito no <a href="#deposito">passo a passo</a>. Você recebe o recibo de mecenato, e o valor conta normalmente para a captação do projeto. A diferença é que a dedução no Imposto de Renda só existe para quem declara pelo modelo completo e tem imposto devido; no modelo simplificado ou na isenção, o apoio não é abatido.</p></details>
     <details><summary>Existe um valor mínimo para patrocinar?</summary><p>Não. Qualquer valor é bem-vindo e pode ser abatido no Imposto de Renda, dentro do limite de 6% do seu imposto devido. Patrocínios de até R$&nbsp;699 já garantem os benefícios da faixa Introitus.</p></details>
